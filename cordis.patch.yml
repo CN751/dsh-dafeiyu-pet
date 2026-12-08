@@ -1,9 +1,7 @@
 - insert:
-    - id: dafeiyu-pet-full
-      name: dsh-dafeiyu-pet-full
+    - id: dafeiyu-pet
+      name: dsh-dafeiyu-pet
       config:
         autoStart: false
         appExe: ""
         ttsUrl: http://127.0.0.1:61988
-
-
